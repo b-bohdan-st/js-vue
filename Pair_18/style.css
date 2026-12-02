@@ -51,6 +51,10 @@ h1 {
     flex-direction: column;
 }
 
+.no-margin {
+    margin: 0;
+}
+
 .field label {
     font-size: 14px;
     font-weight: 600;
