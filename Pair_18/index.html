@@ -11,7 +11,7 @@
         <p class="brand">COMMUNITY</p>
         <h1>Створення акаунту</h1>
         <p class="subtitle">Приєднуйся до нас!</p>
-        <form action="register-form" novalidate>
+        <form novalidate> <!--action="register-form"-->
             <div class="field">
                 <label>Ім'я користувача</label>
                 <input type="text" id="username" placeholder="Наприклад, Іван">
@@ -28,7 +28,7 @@
                 <label>Пароль</label>
                 <div>
                     <input type="password" id="password" placeholder="Мінімум 8 символів">
-                    <button id="toggle-password" class="toggle" type="button">👀</button> <!--🫣-->
+                    <button id="toggle-password" class="toggle" type="button">👀</button>
                 </div>
                 <small id="password-error" class="error"></small>
                 <div class="strength-track"><div class="strength-bar"></div></div>
@@ -44,7 +44,7 @@
                 <small id="terms-error" class="error"></small>
             </div>
 
-            <button id="submit-button" class="submit" type="submit">Зареєструватися</button>
+            <button id="submit-button" class="submit" type="button">Зареєструватися</button>
             <small id="submit-error" class="error"></small>
         </form>
     </main>

@@ -192,3 +192,23 @@ input[type="password"]:focus {
     text-align: center;
     margin-top: 8px;
 }
+
+.strength-bar.weak {
+    width: 20%;
+    background-color: #e62e2d;
+}
+
+.strength-bar.medium {
+    width: 35%;
+    background-color: #ff6600;
+}
+
+.strength-bar.good {
+    width: 50%;
+    background-color: #eab308;
+}
+
+.strength-bar.strong {
+    width: 100%;
+    background-color: #16a34a;
+}
